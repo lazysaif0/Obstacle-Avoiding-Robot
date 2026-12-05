@@ -94,7 +94,7 @@ The following diagram illustrates the hardware connections between the Arduino-c
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone [YOUR_REPOSITORY_URL](https://github.com/lazysaif0/Obstacle-Avoiding-Robot.git)
    ```
 
 2. Open the project `.ino` file using Arduino IDE.
