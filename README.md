@@ -152,7 +152,7 @@ Through this project, I gained practical experience with:
 
 ## 👨‍💻 Author
 
-Computer Engineering Student
+Saif Sajid
 
 **Project Category:** Robotics | Embedded Systems | Arduino
 
