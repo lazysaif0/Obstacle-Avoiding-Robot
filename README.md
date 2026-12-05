@@ -58,7 +58,7 @@ The ultrasonic sensor returns to its center position (115°) after each directio
 
 The following diagram illustrates the hardware connections between the Arduino-compatible motor shield, motors, ultrasonic sensor, servo motor, battery, and switch.
 
-![Circuit Diagram](images/Circuit-Diagram.jpg)
+![Circuit Diagram](images/Circuit%20Diagram.jpg))
 
 ### Arduino Pin Connections
 
