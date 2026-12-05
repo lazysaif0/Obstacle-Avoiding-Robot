@@ -127,8 +127,6 @@ Arduino-Obstacle-Avoiding-Car/
 │   ├── car-side.jpg
 │   ├── car-top.jpg
 │   └── circuit-diagram.webp
-│
-└── LICENSE
 ```
 
 ## 🔮 Future Improvements
