@@ -8,7 +8,7 @@ The project demonstrates the fundamentals of embedded systems, robotics, sensor 
 
 <!-- Add a photograph of your completed car here -->
 
-![Obstacle Avoiding Car](images/car-top.jpeg)
+![Obstacle Avoiding Car](images/car_top.jpeg)
 
 ## ✨ Features
 
